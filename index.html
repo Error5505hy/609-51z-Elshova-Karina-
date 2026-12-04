@@ -10,40 +10,81 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="static/styles/style.css">
+    <link rel="stylesheet" href="style/style.css">
 </head>
 
 <body>
     <header>
-        <div class="container">
-            <nav class="desktop-navigation">
-                <img src="img/logo.svg" alt="Nexcent" class="desktop-navigation_logo">
-                <ul class="desktop-navigation__list">
-                    <li class="desktop-navigation__list-element_active">
-                        <a href="">Home</a>
-                    </li>
-                    <li>
-                        <a href="">Service</a>
-                    </li>
-                    <li>
-                        <a href="">Feature</a>
-                    </li>
-                    <li>
-                        <a href="">Product</a>
-                    </li>
-                    <li>
-                        <a href="">Testimonial</a>
-                    </li>
-                    <li>
-                        <a href="">FAQ</a>
-                    </li>
-                </ul>
-                <div class="desktop-navigation__button">
-                    <button class="button_light-sm">Login</button>
-                    <button class="button_promary-sm">Sign up</button>
+        <nav class="desktop-navigation">
+            <div class="container">
+                <div class="desktop-navigation__wrap">
+                    <img src="img/logo.svg" alt="Nexcent" class="desktop-navigation_logo">
+                    <ul class="navigation__list">
+                        <li class="navigation__list-element_active">
+                            <a href="">Home</a>
+                        </li>
+                        <li>
+                            <a href="">Service</a>
+                        </li>
+                        <li>
+                            <a href="">Feature</a>
+                        </li>
+                        <li>
+                            <a href="">Product</a>
+                        </li>
+                        <li>
+                            <a href="">Testimonial</a>
+                        </li>
+                        <li>
+                            <a href="">FAQ</a>
+                        </li>
+                    </ul>
+                    <div class="navigation__button">
+                        <button class="button_light-sm">Login</button>
+                        <button class="button_promary-sm">Sign up</button>
+                    </div>
                 </div>
-            </nav>
-        </div>
+            </div>
+        </nav>
+        <nav class="mobile-navigation">
+            <div class="mobile-navigation__wrap">
+                <div class="container">
+                    <div class="mobile-navigation__header">
+                        <img src="img/logo.svg" alt="">
+                        <button class="mobile-navigation__header-button">
+                            <img src="img/menu-open.svg" alt="" class="icon_menu-open">
+                            <img src="img/menu-close.svg" alt="" class="icon_menu-close">
+                        </button>
+                    </div>
+                    <div class="mobile-navigation__content">
+                        <ul class="navigation__list">
+                            <li class="navigation__list-element_active">
+                                <a href="">Home</a>
+                            </li>
+                            <li>
+                                <a href="">Service</a>
+                            </li>
+                            <li>
+                                <a href="">Feature</a>
+                            </li>
+                            <li>
+                                <a href="">Product</a>
+                            </li>
+                            <li>
+                                <a href="">Testimonial</a>
+                            </li>
+                            <li>
+                                <a href="">FAQ</a>
+                            </li>
+                        </ul>
+                        <div class="navigation__button">
+                            <button class="button_light-sm">Login</button>
+                            <button class="button_promary-sm">Sign up</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
     </header>
     <main>
         <section class="promo">
@@ -51,7 +92,7 @@
                 <div class="promo__content">
                     <div class="promo__group">
                         <h1>Lessons and insights <span>from 8 years</span></h1>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Elementum nisi aliquet <br> volutpat
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Elementum nisi aliquet volutpat
                             pellentesque
                             volutpat est. </p>
                         <button class="button_promary-xl">Register</button>
@@ -118,7 +159,9 @@
     <footer class="footer">
         <div class="container">
             <div class="footer__content">
-                <img src="img/Logo-big.svg" alt="">
+                <div class="footer__logo">
+                    <img src="img/Logo-big.svg" alt="">
+                </div>
                 <div class="footer__item">
                     <h4>Company</h4>
                     <ul class="footer__item-links">
@@ -138,10 +181,11 @@
                     </ul>
                 </div>
                 <div class="footer__item">
-                    <h4 class="text-right">Stay up to date</h4>
+                    <h4>Stay up to date</h4>
                     <form action="" class="footer__form">
                         <label>
-                            <input class="footer__form-input" type="email" name="email" id="email" placeholder="Your email address">
+                            <input class="footer__form-input" type="email" name="email" id="email"
+                                placeholder="Your email address">
                         </label>
                         <button type="submit" class="buuton_icon">
                             <img src="img/send.svg" alt="">
@@ -158,6 +202,10 @@
             <div class="footer__copyright">Copyright © 2020 Nexcent ltd. All rights reserved</div>
         </div>
     </footer>
+
+    <script src="main.js">
+
+    </script>
 </body>
 
 </html>

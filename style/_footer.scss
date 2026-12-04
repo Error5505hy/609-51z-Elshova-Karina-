@@ -1,5 +1,5 @@
 .footer {
-    background-color: #263238;
+    background-color:  $secondary;
     padding: 60px 0 20px;
 }
 
@@ -8,11 +8,34 @@
     justify-content: space-between;
     align-items: flex-start;
     margin-bottom: 80px;
+
+    @media (max-width:$breakpoints-lg) {
+        flex-wrap: wrap;
+    }
+
+     @media (max-width:$breakpoints-md) {
+            row-gap: 40px;
+            column-gap: 100px;
+            justify-content: flex-start;
+            margin-bottom: 40px;
+         }
+}
+
+
+.footer__logo{
+     @media (max-width:$breakpoints-lg) {
+        width: 100%;
+        margin-bottom: 24px;
+    }
+
+      @media (max-width:$breakpoints-md) {
+            margin-bottom: 0;
+         }
 }
 
 .footer__item {
     h4 {
-        color: #FFFFFF;
+        color: $white;
         margin-bottom: 24px;
     }
 
@@ -25,7 +48,7 @@
             line-height: 20px;
         }
         a {
-            color: #FFFFFF;
+            color: $white;
             font-size: 14px;
         }
 
@@ -34,6 +57,14 @@
             transition: 200ms;
         }
     }
+
+    &:last-child{
+        text-align: right;
+         @media (max-width:$breakpoints-md) {
+            text-align: left;
+            width: 100%;
+         }
+    }
 }
 
 .footer__form {
@@ -41,11 +72,14 @@
     overflow: hidden;
     width: 291px;
     border-radius: 8px;
-    background-color: #3B464C;
+    background-color: $light-secondary;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 8px;
+     @media (max-width:$breakpoints-sm) {
+        width: 100%;
+    }
 
     label {
         width: 100%;
@@ -58,7 +92,7 @@
         padding: 12px;
         padding-right: 0;
         outline: none;
-        color: #FFFFFF;
+        color: $white;
         font-size: 14px;
         line-height: 20px;
 
@@ -75,6 +109,9 @@
     text-align: center;
     font-size: 14px;
     line-height: 20px;
+         @media (max-width:$breakpoints-md) {
+            text-align: left;
+         }
 }
 
 .footer__item-social{
@@ -89,7 +126,7 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        background-color: #3B464C;
+        background-color: $light-secondary;
         border-radius: 50%;
     }
 
@@ -97,4 +134,8 @@
         transform: scale(1.1);
         transition: 200ms;
     }
+
+    @media (max-width:$breakpoints-md) {
+            justify-content: flex-start;
+         }
 }
